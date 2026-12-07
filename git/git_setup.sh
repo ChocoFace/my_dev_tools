@@ -1,4 +1,9 @@
 #!/bin/bash
+#这个是帮助初次服务器上传到git上需要连接ssh
+#
+#1.添加执行权限 chmod +x git_setup.sh
+#2.运行脚本 ./git_setup.sh your_email@example.com
+#3.自己去建立一个项目库，然后就可以将自己的项目库连接发给ai了
 set -e
 
 EMAIL="${1:-your_email@example.com}"
